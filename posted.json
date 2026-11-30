@@ -615,5 +615,20 @@
       "5700049"
     ],
     "imageQuery": "laptop keyboard"
+  },
+  {
+    "date": "2026-11-30",
+    "category": "vibe_coding",
+    "categoryLabel": "Vibe Coding",
+    "title": "Stop AI from rewriting your whole app",
+    "topic": "How to stop AI from rebuilding your app every time you ask for a small change",
+    "url": "https://chetnatechblog.blogspot.com/2026/11/stop-ai-from-rewriting-your-whole-app.html",
+    "postId": "656647807719495460",
+    "draft": false,
+    "imageIds": [
+      "1839406",
+      "1339892"
+    ],
+    "imageQuery": "split screen code editor"
   }
 ]
