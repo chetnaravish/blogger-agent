@@ -630,5 +630,20 @@
       "1339892"
     ],
     "imageQuery": "split screen code editor"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "ai_updates",
+    "categoryLabel": "AI Updates",
+    "title": "Stop Google from Training AI on Your Maps Data",
+    "topic": "What to do when Google asks if you want to train AI on your Maps data",
+    "url": "https://chetnatechblog.blogspot.com/2026/11/stop-google-from-training-ai-on-your.html",
+    "postId": "5496708951101855784",
+    "draft": false,
+    "imageIds": [
+      "1869510",
+      "410324"
+    ],
+    "imageQuery": "smartphone showing map app"
   }
 ]
