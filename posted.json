@@ -660,5 +660,20 @@
       "1917737"
     ],
     "imageQuery": "person using laptop at desk"
+  },
+  {
+    "date": "2026-12-03",
+    "category": "vibe_coding",
+    "categoryLabel": "Vibe Coding",
+    "title": "How to stop AI from deleting your working code",
+    "topic": "How to stop AI from deleting your working code when adding features",
+    "url": "https://chetnatechblog.blogspot.com/2026/12/how-to-stop-ai-from-deleting-your.html",
+    "postId": "6331918099207921828",
+    "draft": false,
+    "imageIds": [
+      "1839406",
+      "6105750"
+    ],
+    "imageQuery": "code editor screen"
   }
 ]
