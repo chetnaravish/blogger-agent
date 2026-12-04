@@ -675,5 +675,20 @@
       "6105750"
     ],
     "imageQuery": "code editor screen"
+  },
+  {
+    "date": "2026-12-04",
+    "category": "ai_updates",
+    "categoryLabel": "AI Updates",
+    "title": "Amazon's Open-Weight Model: Does It Keep Your Data Safe?",
+    "topic": "Does Amazon's new open-weight model protect your data from a China crackdown?",
+    "url": "https://chetnatechblog.blogspot.com/2026/12/amazons-open-weight-model-does-it-keep.html",
+    "postId": "2341883556344506387",
+    "draft": false,
+    "imageIds": [
+      "1839876",
+      "8118380"
+    ],
+    "imageQuery": "laptop with code on screen"
   }
 ]
