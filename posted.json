@@ -705,5 +705,20 @@
       "792162"
     ],
     "imageQuery": "person reviewing laptop screen"
+  },
+  {
+    "date": "2026-12-06",
+    "category": "vibe_coding",
+    "categoryLabel": "Vibe Coding",
+    "title": "Building multi-page apps in Lovable without losing context",
+    "topic": "How to structure multi-page apps in Lovable without losing context",
+    "url": "https://chetnatechblog.blogspot.com/2026/12/building-multi-page-apps-in-lovable.html",
+    "postId": "6156136778591205719",
+    "draft": false,
+    "imageIds": [
+      "1839876",
+      "485611"
+    ],
+    "imageQuery": "laptop screen showing code"
   }
 ]
