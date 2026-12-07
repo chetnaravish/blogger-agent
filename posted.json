@@ -720,5 +720,20 @@
       "485611"
     ],
     "imageQuery": "laptop screen showing code"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "ai_updates",
+    "categoryLabel": "AI Updates",
+    "title": "Why DeepSeek keeps top models private",
+    "topic": "Is DeepSeek keeping its best models closed-source for safety?",
+    "url": "https://chetnatechblog.blogspot.com/2026/12/why-deepseek-keeps-top-models-private.html",
+    "postId": "4616002388987774720",
+    "draft": false,
+    "imageIds": [
+      "1503202",
+      "3865312"
+    ],
+    "imageQuery": "person using phone"
   }
 ]
