@@ -750,5 +750,20 @@
       "4357662"
     ],
     "imageQuery": "laptop screen showing email dashboard"
+  },
+  {
+    "date": "2026-12-09",
+    "category": "vibe_coding",
+    "categoryLabel": "Vibe Coding",
+    "title": "Stop Cursor from dumping files in the root folder",
+    "topic": "How to tell Cursor where to put new files",
+    "url": "https://chetnatechblog.blogspot.com/2026/12/stop-cursor-from-dumping-files-in-root.html",
+    "postId": "6716972867820481458",
+    "draft": false,
+    "imageIds": [
+      "1839406",
+      "1850170"
+    ],
+    "imageQuery": "computer screen code editor"
   }
 ]
