@@ -765,5 +765,20 @@
       "1850170"
     ],
     "imageQuery": "computer screen code editor"
+  },
+  {
+    "date": "2026-12-10",
+    "category": "ai_updates",
+    "categoryLabel": "AI Updates",
+    "title": "When AI Talks in a Code You Can't Read",
+    "topic": "What does it mean when AI models speak a language humans don't understand?",
+    "url": "https://chetnatechblog.blogspot.com/2026/12/when-ai-talks-in-code-you-cant-read.html",
+    "postId": "6049185970466293482",
+    "draft": false,
+    "imageIds": [
+      "762548",
+      "2925964"
+    ],
+    "imageQuery": "person looking at laptop screen"
   }
 ]
