@@ -780,5 +780,20 @@
       "2925964"
     ],
     "imageQuery": "person looking at laptop screen"
+  },
+  {
+    "date": "2026-12-11",
+    "category": "digital_marketing",
+    "categoryLabel": "Digital Marketing",
+    "title": "How to Prompt AI for Meta Descriptions That Get Clicks",
+    "topic": "How to Use AI to Write Meta Descriptions That Actually Improve CTR",
+    "url": "https://chetnatechblog.blogspot.com/2026/12/how-to-prompt-ai-for-meta-descriptions.html",
+    "postId": "6215437466748457378",
+    "draft": false,
+    "imageIds": [
+      "1839876",
+      "849825"
+    ],
+    "imageQuery": "laptop screen showing code"
   }
 ]
