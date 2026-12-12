@@ -795,5 +795,20 @@
       "849825"
     ],
     "imageQuery": "laptop screen showing code"
+  },
+  {
+    "date": "2026-12-12",
+    "category": "vibe_coding",
+    "categoryLabel": "Vibe Coding",
+    "title": "Stop AI from breaking your code style in Cursor and Lovable",
+    "topic": "How to keep AI from ignoring your existing code style",
+    "url": "https://chetnatechblog.blogspot.com/2026/12/stop-ai-from-breaking-your-code-style.html",
+    "postId": "8933445452035527631",
+    "draft": false,
+    "imageIds": [
+      "1839876",
+      "849825"
+    ],
+    "imageQuery": "laptop screen with code"
   }
 ]
