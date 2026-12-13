@@ -810,5 +810,20 @@
       "849825"
     ],
     "imageQuery": "laptop screen with code"
+  },
+  {
+    "date": "2026-12-13",
+    "category": "ai_updates",
+    "categoryLabel": "AI Updates",
+    "title": "TRACE Act: Does it stop you running local AI?",
+    "topic": "What the TRACE Act means for your local AI",
+    "url": "https://chetnatechblog.blogspot.com/2026/12/trace-act-does-it-stop-you-running.html",
+    "postId": "7174362562781411198",
+    "draft": false,
+    "imageIds": [
+      "1867096",
+      "2160321"
+    ],
+    "imageQuery": "person using laptop"
   }
 ]
