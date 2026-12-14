@@ -825,5 +825,20 @@
       "2160321"
     ],
     "imageQuery": "person using laptop"
+  },
+  {
+    "date": "2026-12-14",
+    "category": "digital_marketing",
+    "categoryLabel": "Digital Marketing",
+    "title": "Turn One Podcast into Blog Content with AI",
+    "topic": "How to Use AI to Repurpose One Podcast into SEO-Optimized Blog Content",
+    "url": "https://chetnatechblog.blogspot.com/2026/12/turn-one-podcast-into-blog-content-with.html",
+    "postId": "3097311201759520201",
+    "draft": false,
+    "imageIds": [
+      "2303851",
+      "6105750"
+    ],
+    "imageQuery": "headphones on desk"
   }
 ]
