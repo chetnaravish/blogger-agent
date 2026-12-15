@@ -840,5 +840,20 @@
       "6105750"
     ],
     "imageQuery": "headphones on desk"
+  },
+  {
+    "date": "2026-12-15",
+    "category": "vibe_coding",
+    "categoryLabel": "Vibe Coding",
+    "title": "Stop AI from breaking your app's design consistency",
+    "topic": "How to keep your AI-generated app looking consistent across all pages",
+    "url": "https://chetnatechblog.blogspot.com/2026/12/stop-ai-from-breaking-your-apps-design.html",
+    "postId": "385854072946040155",
+    "draft": false,
+    "imageIds": [
+      "497004",
+      "1867967"
+    ],
+    "imageQuery": "color palette swatches"
   }
 ]
