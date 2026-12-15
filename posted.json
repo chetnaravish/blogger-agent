@@ -855,5 +855,20 @@
       "1867967"
     ],
     "imageQuery": "color palette swatches"
+  },
+  {
+    "date": "2026-12-16",
+    "category": "ai_updates",
+    "categoryLabel": "AI Updates",
+    "title": "AI Black Box: Why 'We Don't Know' Matters to You",
+    "topic": "Does 'We Don't Know How It Works' Mean Your AI Is Unsafe?",
+    "url": "https://chetnatechblog.blogspot.com/2026/12/ai-black-box-why-we-dont-know-matters.html",
+    "postId": "5008657764376429090",
+    "draft": false,
+    "imageIds": [
+      "1867096",
+      "5090539"
+    ],
+    "imageQuery": "person using laptop"
   }
 ]
