@@ -870,5 +870,20 @@
       "5090539"
     ],
     "imageQuery": "person using laptop"
+  },
+  {
+    "date": "2026-12-17",
+    "category": "digital_marketing",
+    "categoryLabel": "Digital Marketing",
+    "title": "Write JSON-LD Schema for Blogs with AI: A Step-by-Step Guide",
+    "topic": "How to write a schema markup for blog posts with AI",
+    "url": "https://chetnatechblog.blogspot.com/2026/12/write-json-ld-schema-for-blogs-with-ai.html",
+    "postId": "4162177578899013296",
+    "draft": false,
+    "imageIds": [
+      "2620118",
+      "4565916"
+    ],
+    "imageQuery": "laptop showing code editor"
   }
 ]
