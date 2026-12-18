@@ -885,5 +885,20 @@
       "4565916"
     ],
     "imageQuery": "laptop showing code editor"
+  },
+  {
+    "date": "2026-12-18",
+    "category": "vibe_coding",
+    "categoryLabel": "Vibe Coding",
+    "title": "Stop AI from Breaking Your Database Schema",
+    "topic": "How to stop AI from ignoring your existing database schema",
+    "url": "https://chetnatechblog.blogspot.com/2026/12/stop-ai-from-breaking-your-database.html",
+    "postId": "350286258934117784",
+    "draft": false,
+    "imageIds": [
+      "924920",
+      "2853048"
+    ],
+    "imageQuery": "laptop screen code"
   }
 ]
