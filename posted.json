@@ -900,5 +900,20 @@
       "2853048"
     ],
     "imageQuery": "laptop screen code"
+  },
+  {
+    "date": "2026-12-19",
+    "category": "ai_updates",
+    "categoryLabel": "AI Updates",
+    "title": "AI Citations: Only 2 of 52 Were Real",
+    "topic": "Does AI Hallucinate Citations in Your Research?",
+    "url": "https://chetnatechblog.blogspot.com/2026/12/ai-citations-only-2-of-52-were-real.html",
+    "postId": "7329943948325820591",
+    "draft": false,
+    "imageIds": [
+      "10410918",
+      "3277872"
+    ],
+    "imageQuery": "person checking links on laptop"
   }
 ]
