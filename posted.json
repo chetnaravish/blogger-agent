@@ -930,5 +930,20 @@
       "594090"
     ],
     "imageQuery": "laptop screen showing text comparison"
+  },
+  {
+    "date": "2026-12-21",
+    "category": "vibe_coding",
+    "categoryLabel": "Vibe Coding",
+    "title": "Stop AI from Hardcoding Your Secrets",
+    "topic": "How to prevent AI from hardcoding your environment variables",
+    "url": "https://chetnatechblog.blogspot.com/2026/12/stop-ai-from-hardcoding-your-secrets.html",
+    "postId": "2103198581387970705",
+    "draft": false,
+    "imageIds": [
+      "924920",
+      "56302"
+    ],
+    "imageQuery": "laptop screen code"
   }
 ]
