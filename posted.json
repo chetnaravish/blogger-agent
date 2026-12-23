@@ -960,5 +960,20 @@
       "410311"
     ],
     "imageQuery": "laptop screen with code"
+  },
+  {
+    "date": "2026-12-23",
+    "category": "digital_marketing",
+    "categoryLabel": "Digital Marketing",
+    "title": "Link Website Data to AI for Smarter Emails",
+    "topic": "How to use AI to create email segmentation rules from your website behavior data",
+    "url": "https://chetnatechblog.blogspot.com/2026/12/link-website-data-to-ai-for-smarter.html",
+    "postId": "988567314291842077",
+    "draft": false,
+    "imageIds": [
+      "7954900",
+      "767776"
+    ],
+    "imageQuery": "person looking at phone"
   }
 ]
