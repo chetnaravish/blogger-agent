@@ -975,5 +975,20 @@
       "767776"
     ],
     "imageQuery": "person looking at phone"
+  },
+  {
+    "date": "2026-12-24",
+    "category": "vibe_coding",
+    "categoryLabel": "Vibe Coding",
+    "title": "Stop AI Coding Tools From Inventing Fake Features",
+    "topic": "How to stop AI from inventing fake features in your app",
+    "url": "https://chetnatechblog.blogspot.com/2026/12/stop-ai-coding-tools-from-inventing.html",
+    "postId": "2978539306978714356",
+    "draft": false,
+    "imageIds": [
+      "1839406",
+      "1867096"
+    ],
+    "imageQuery": "computer screen with code"
   }
 ]
