@@ -990,5 +990,20 @@
       "1867096"
     ],
     "imageQuery": "computer screen with code"
+  },
+  {
+    "date": "2026-12-25",
+    "category": "ai_updates",
+    "categoryLabel": "AI Updates",
+    "title": "Nvidia's AI Shift: What Changes for You",
+    "topic": "Nvidia's Pivot to Frontier AI: What It Means for Your Model Choices",
+    "url": "https://chetnatechblog.blogspot.com/2026/12/nvidias-ai-shift-what-changes-for-you.html",
+    "postId": "3453436174055140971",
+    "draft": false,
+    "imageIds": [
+      "410324",
+      "620817"
+    ],
+    "imageQuery": "person using smartphone"
   }
 ]
