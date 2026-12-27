@@ -1020,5 +1020,20 @@
       "1903444"
     ],
     "imageQuery": "person typing on laptop"
+  },
+  {
+    "date": "2026-12-27",
+    "category": "vibe_coding",
+    "categoryLabel": "Vibe Coding",
+    "title": "Stop AI from creating unused pages in your app",
+    "topic": "Stop AI from creating unused pages in your app",
+    "url": "https://chetnatechblog.blogspot.com/2026/12/stop-ai-from-creating-unused-pages-in.html",
+    "postId": "296657607455919214",
+    "draft": false,
+    "imageIds": [
+      "1839406",
+      "516279"
+    ],
+    "imageQuery": "computer screen code"
   }
 ]
