@@ -1035,5 +1035,20 @@
       "516279"
     ],
     "imageQuery": "computer screen code"
+  },
+  {
+    "date": "2026-12-28",
+    "category": "ai_updates",
+    "categoryLabel": "AI Updates",
+    "title": "Does the US AI ID Bill Touch You?",
+    "topic": "Does the US bill requiring ID checks for AI model downloads affect you?",
+    "url": "https://chetnatechblog.blogspot.com/2026/12/does-us-ai-id-bill-touch-you.html",
+    "postId": "9084919202041455230",
+    "draft": false,
+    "imageIds": [
+      "924920",
+      "410324"
+    ],
+    "imageQuery": "laptop screen showing code"
   }
 ]
