@@ -1080,5 +1080,20 @@
       "3534409"
     ],
     "imageQuery": "laptop screen code"
+  },
+  {
+    "date": "2026-12-31",
+    "category": "ai_updates",
+    "categoryLabel": "AI Updates",
+    "title": "EU AI Rules: Does Your Free Chatbot Need to Show Its Face?",
+    "topic": "Does the new EU AI Act transparency rule affect my free AI chatbot?",
+    "url": "https://chetnatechblog.blogspot.com/2026/12/eu-ai-rules-does-your-free-chatbot-need.html",
+    "postId": "7681383217421432394",
+    "draft": false,
+    "imageIds": [
+      "924920",
+      "2980866"
+    ],
+    "imageQuery": "person checking laptop screen"
   }
 ]
