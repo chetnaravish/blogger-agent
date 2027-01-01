@@ -1095,5 +1095,20 @@
       "2980866"
     ],
     "imageQuery": "person checking laptop screen"
+  },
+  {
+    "date": "2027-01-01",
+    "category": "digital_marketing",
+    "categoryLabel": "Digital Marketing",
+    "title": "Turn Cold Traffic into Warm Emails Using AI",
+    "topic": "How to Use AI to Turn Cold Organic Traffic into Warm Email Subscribers",
+    "url": "https://chetnatechblog.blogspot.com/2026/12/turn-cold-traffic-into-warm-emails.html",
+    "postId": "5773380860157053807",
+    "draft": false,
+    "imageIds": [
+      "3113279",
+      "924920"
+    ],
+    "imageQuery": "smartphone showing chat interface"
   }
 ]
