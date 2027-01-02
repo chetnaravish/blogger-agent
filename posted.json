@@ -1110,5 +1110,20 @@
       "924920"
     ],
     "imageQuery": "smartphone showing chat interface"
+  },
+  {
+    "date": "2027-01-02",
+    "category": "vibe_coding",
+    "categoryLabel": "Vibe Coding",
+    "title": "Stop AI from adding extra libraries to your code",
+    "topic": "How to stop AI from adding unnecessary dependencies",
+    "url": "https://chetnatechblog.blogspot.com/2027/01/stop-ai-from-adding-extra-libraries-to.html",
+    "postId": "444559648985962891",
+    "draft": false,
+    "imageIds": [
+      "1283624",
+      "865087"
+    ],
+    "imageQuery": "code editor screen"
   }
 ]
